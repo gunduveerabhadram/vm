@@ -1,0 +1,8 @@
+location            = "eastus"
+resource_group_name = "rg-demo-linux-vm"
+vm_name             = "demo-linux-vm"
+vm_size             = "Standard_B2s"
+environment         = "dev"
+owner               = "platform-team"
+admin_username      = "azureuser"
+admin_password      = "P@ssw0rd1234!"
